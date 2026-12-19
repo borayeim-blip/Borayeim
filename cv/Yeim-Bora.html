@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yeim Bora — Full-Stack Developer</title>
+  <style>
+    @page { size: A4; margin: 0; }
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      --ink: #10263f;
+      --accent: #1758a7;
+      --rule: #c5d4e4;
+      background: #e9eef5;
+      color: #26394e;
+      font: 11pt/1.43 "Segoe UI", Arial, sans-serif;
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+    main {
+      width: 210mm;
+      min-height: 296.8mm;
+      margin: auto;
+      padding: 13mm 16mm;
+      background: white;
+    }
+    header { display: flex; justify-content: space-between; align-items: center; }
+    /* Show only the existing headshot from the original CV. */
+    .portrait {
+      flex: none;
+      width: 31mm;
+      height: 31mm;
+      border-radius: 50%;
+      background: url("original.png") 8.5% 6.65% / 366% auto no-repeat;
+      outline: 1px solid var(--rule);
+      outline-offset: 3px;
+    }
+    h1, h3, dt, strong { color: var(--ink); }
+    h1 { font-size: 32pt; line-height: 1.08; letter-spacing: -.035em; }
+    .role { color: var(--accent); font-size: 15pt; font-weight: 600; margin: .6mm 0 2mm; }
+    address { font-size: 10.5pt; line-height: 1.55; font-style: normal; }
+    address span { margin-inline: 2.5mm; color: #7591af; }
+    a { color: inherit; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .summary { margin-top: 5mm; padding-top: 4mm; border-top: 2px solid var(--ink); }
+    section { margin-top: 5.5mm; }
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: 3mm;
+      margin-bottom: 2mm;
+      color: var(--accent);
+      font-size: 10.5pt;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    h2::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+    h3 { font-size: 11.5pt; line-height: 1.35; margin-bottom: .6mm; }
+    h3 span { font-weight: 400; color: #425a72; }
+    .entry { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+    .period, .link { font-size: 10pt; white-space: nowrap; color: #415a74; }
+    .link { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    article + article { margin-top: 3.2mm; }
+    ul { padding-left: 5mm; }
+    li::marker { color: var(--accent); }
+    li + li { margin-top: .6mm; }
+    dl > div { display: flex; gap: 2mm; }
+    dl > div + div { margin-top: .8mm; }
+    dt { flex: 0 0 34mm; font-weight: 600; }
+    .languages { margin-top: 2.4mm; }
+    @media print { body { background: white; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Yeim Bora</h1>
+        <p class="role">Full-Stack Developer</p>
+        <address>
+          Phnom Penh, Cambodia<span>·</span><a href="tel:+855964644504">+855 96 464 4504</a><br>
+          <a href="mailto:borayeim@gmail.com">borayeim@gmail.com</a><span>·</span><a href="https://github.com/Borayeim">github.com/Borayeim</a>
+        </address>
+      </div>
+      <div class="portrait" aria-hidden="true"></div>
+    </header>
+    <p class="summary">I’m a third-year IT student who builds online stores and business tools. I develop web interfaces with React and TypeScript and build APIs with Node.js and Express.</p>
+
+    <section>
+      <h2>Technical skills</h2>
+      <dl>
+        <div><dt>Front end</dt><dd>React, TypeScript, JavaScript, HTML, CSS, Bootstrap</dd></div>
+        <div><dt>Back end</dt><dd>Node.js, Express, PHP, Python, Socket.IO</dd></div>
+        <div><dt>Databases</dt><dd>MySQL, MongoDB, Firebase</dd></div>
+        <div><dt>Tools</dt><dd>Git, GitHub, Docker, Netlify</dd></div>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <article>
+        <div class="entry">
+          <h3>Game Development Intern <span>· <a href="https://www.bbinnotek.com/">BB-Innotek</a></span></h3>
+          <span class="period">1 month</span>
+        </div>
+        <ul>
+          <li>Developed BB-Innotek’s website and an online system for its staff.</li>
+          <li>Developed and maintained the company’s FiveM server outside regular working hours.</li>
+          <li>Boosted social media posts to promote the company’s page.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Graphic Design &amp; Video Editing <span>· National Technical Training Institute</span></h3>
+          <span class="period">2023 – 2024</span>
+        </div>
+      </article>
+    </section>
+
+    <section>
+      <h2>Selected projects</h2>
+      <article>
+        <div class="entry">
+          <h3>BOTSTORE <span>· Digital marketplace</span></h3>
+          <a class="link" href="https://botstore.wasmer.app/verify">botstore.wasmer.app</a>
+        </div>
+        <p>Implemented Google and Discord sign-in for a digital storefront. Integrated Bakong KHQR, ABA PayWay, and cryptocurrency payments at checkout.</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Coffee 1bit <span>· Online ordering and café management</span></h3>
+          <a class="link" href="https://coffee1bit-bora.vercel.app/">coffee1bit-bora.vercel.app</a>
+        </div>
+        <p>Built an online menu and shopping cart. Created a separate PHP application that lets café staff update menu items, track sales, and view reports.</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Discord Store Bot <span>· Python</span></h3>
+          <a class="link" href="https://github.com/borayeim-blip/bot-discord1">Source code on GitHub</a>
+        </div>
+        <p>Automated stock checks and order placement so customers can shop directly in Discord.</p>
+      </article>
+      <article>
+        <h3>GENZDEV <span>· FiveM server owner and developer</span></h3>
+        <p>Develop custom gameplay scripts for FiveM servers using Lua, QBox, ESX, and QBCore. Manage the GENZDEV roleplay server and its Discord community.</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <h3>National Technical Training Institute (NTTI)</h3>
+        <span class="period">2023 – Present</span>
+      </div>
+      <p>Bachelor’s degree in Information Technology, in progress · Year 3, Semester 2</p>
+      <p>Associate degree completed at NTTI</p>
+      <p class="languages"><strong>Languages</strong> &nbsp; Khmer (native) · English (basic)</p>
+    </section>
+  </main>
+</body>
+</html>

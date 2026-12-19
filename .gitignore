@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+
+# Continuity
+SESSION_HANDOFF.md
+.continuity/

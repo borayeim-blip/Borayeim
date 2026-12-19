@@ -1,0 +1,39 @@
+:root {
+    --bg: #03050b;
+    --surface: #0a0c13;
+    --surface-2: #11141d;
+    --line: rgba(255, 255, 255, .09);
+    --text: #f1f5ff;
+    --muted: #8e98b3;
+    --accent: #2f6bff;
+    --accent-hi: #6c9bff;
+    --accent-ink: #ffffff;
+    --cool: #7aa7ff;
+    --cyan: #00c8ff;
+    --radius: 16px;
+    --font-display: "Inter", "Segoe UI", sans-serif;
+    --font-body: "Inter", "Segoe UI", sans-serif;
+    color-scheme: dark;
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.65;
+    color: var(--text);
+    background: var(--bg);
+}
+
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+img { max-width: 100%; display: block; }
+h1, h2, h3, h4, h5 { font-family: var(--font-display); line-height: 1.15; font-weight: 700; }
+
+:focus-visible { outline: 2px solid var(--accent-hi); outline-offset: 3px; border-radius: 6px; }
+::selection { background: var(--accent); color: var(--accent-ink); }
+
+.hero-lead { color: var(--muted); max-width: 62ch; font-size: 1.05rem; }
